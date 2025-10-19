@@ -1,6 +1,6 @@
 <div align=center>
   <h2> RDMaven </h2>
-  <h3>~ DevOps @ travelgreen<br>~ Student in Maths/Physics/CompSci @ Lycée Hoche (MP2I), France.</h3>
+  <h3>~ DevOps @ travelgreen<br>~ Student @ Télécom Paris, France.</h3>
   <img alt="Profil views" src="https://komarev.com/ghpvc/?username=RDMaven&label=Profile%20views&color=9745f5&style=flat">
 </div>
 
